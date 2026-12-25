@@ -1,0 +1,996 @@
+{
+  "type": "offline_simulation",
+  "alert": {
+    "clock": "synthetic_seconds",
+    "events": [
+      {
+        "t": 96,
+        "event": "START",
+        "job": "Q002",
+        "generation": 1,
+        "slot": 2,
+        "epoch": 1
+      },
+      {
+        "t": 126,
+        "event": "LOCAL_STOP",
+        "temp_c": 53
+      },
+      {
+        "t": 126.25,
+        "event": "HOT",
+        "awaiting_stop": true
+      },
+      {
+        "t": 126.6,
+        "event": "STOP_ACK",
+        "accepted": true
+      },
+      {
+        "t": 127,
+        "event": "REDISPATCH",
+        "job": "Q002",
+        "generation": 2,
+        "slot": 8,
+        "epoch": 1
+      },
+      {
+        "t": 127.5,
+        "event": "START_ACK",
+        "handover_s": 1.5
+      },
+      {
+        "t": 217,
+        "event": "LATE_RESULT",
+        "accepted": false
+      },
+      {
+        "t": 247.5,
+        "event": "FINISH",
+        "accepted": true
+      },
+      {
+        "t": 426.25,
+        "event": "STILL_WARM",
+        "state": "COOLING"
+      },
+      {
+        "t": 436.25,
+        "event": "RECOVERED",
+        "state": "READY"
+      }
+    ],
+    "completed": [
+      "Q002"
+    ],
+    "waiting": [
+      "Q003"
+    ],
+    "starts": 2
+  },
+  "day": {
+    "baseline": {
+      "accepted": 345600,
+      "finished": 345600,
+      "starts": 345600,
+      "queued": 0,
+      "running": 0,
+      "rotations": 68000,
+      "normal_end_overtemp": 0,
+      "max_queue": 0,
+      "peak_hourly": 8,
+      "peak_model_c": 48.65,
+      "max_wait_s": 0
+    },
+    "device0": {
+      "device": 0,
+      "accepted": 1728,
+      "finished": 1728,
+      "starts": 1728,
+      "queued": 0,
+      "running": 0,
+      "pending_stop": 0,
+      "max_queue": 0,
+      "peak_concurrency": 3,
+      "peak_hourly": 8,
+      "rotations": 340,
+      "peak_model_c": 48.65,
+      "injected_hot": 0,
+      "normal_end_overtemp": 0,
+      "stale_callbacks": 0,
+      "max_wait_s": 0,
+      "switches": [],
+      "slot_starts": [
+        173,
+        173,
+        172,
+        172,
+        173,
+        173,
+        173,
+        173,
+        173,
+        173
+      ],
+      "trace": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          48,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          96,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          144,
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          192,
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          240,
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          288,
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          336,
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          384,
+          8,
+          1,
+          1
+        ],
+        [
+          9,
+          432,
+          9,
+          1,
+          1
+        ],
+        [
+          10,
+          480,
+          2,
+          1,
+          2
+        ],
+        [
+          11,
+          528,
+          3,
+          1,
+          2
+        ],
+        [
+          48,
+          2304,
+          8,
+          1,
+          5
+        ]
+      ]
+    },
+    "failed": {
+      "device": 0,
+      "accepted": 1728,
+      "finished": 1728,
+      "starts": 1729,
+      "queued": 0,
+      "running": 0,
+      "pending_stop": 0,
+      "max_queue": 3,
+      "peak_concurrency": 6,
+      "peak_hourly": 8,
+      "rotations": 342,
+      "peak_model_c": 51.49,
+      "injected_hot": 0,
+      "normal_end_overtemp": 0,
+      "stale_callbacks": 1,
+      "max_wait_s": 144,
+      "switches": [
+        {
+          "job": 2,
+          "old": 2,
+          "new": 8,
+          "delay_s": 1.5
+        }
+      ],
+      "slot_starts": [
+        192,
+        192,
+        1,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "trace": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          48,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          96,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          127.5,
+          8,
+          2,
+          1
+        ],
+        [
+          3,
+          144,
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          192,
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          240,
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          288,
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          336,
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          384,
+          9,
+          1,
+          1
+        ],
+        [
+          9,
+          432,
+          1,
+          1,
+          2
+        ],
+        [
+          10,
+          480,
+          3,
+          1,
+          2
+        ],
+        [
+          11,
+          528,
+          4,
+          1,
+          2
+        ],
+        [
+          48,
+          2304,
+          1,
+          1,
+          6
+        ]
+      ]
+    },
+    "hot": {
+      "device": 0,
+      "accepted": 1728,
+      "finished": 1728,
+      "starts": 1729,
+      "queued": 0,
+      "running": 0,
+      "pending_stop": 0,
+      "max_queue": 0,
+      "peak_concurrency": 4,
+      "peak_hourly": 8,
+      "rotations": 340,
+      "peak_model_c": 53.0,
+      "injected_hot": 1,
+      "normal_end_overtemp": 0,
+      "stale_callbacks": 1,
+      "max_wait_s": 1.5,
+      "switches": [
+        {
+          "job": 2,
+          "old": 2,
+          "new": 8,
+          "delay_s": 1.5
+        }
+      ],
+      "slot_starts": [
+        173,
+        173,
+        173,
+        172,
+        173,
+        173,
+        173,
+        173,
+        173,
+        173
+      ],
+      "trace": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          48,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          96,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          127.5,
+          8,
+          2,
+          1
+        ],
+        [
+          3,
+          144,
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          192,
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          240,
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          288,
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          336,
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          384,
+          9,
+          1,
+          1
+        ],
+        [
+          9,
+          432,
+          1,
+          1,
+          2
+        ],
+        [
+          10,
+          480,
+          3,
+          1,
+          2
+        ],
+        [
+          11,
+          528,
+          4,
+          1,
+          2
+        ],
+        [
+          48,
+          2304,
+          9,
+          1,
+          5
+        ]
+      ]
+    },
+    "silent": {
+      "device": 0,
+      "accepted": 1728,
+      "finished": 1728,
+      "starts": 1729,
+      "queued": 0,
+      "running": 0,
+      "pending_stop": 0,
+      "max_queue": 3,
+      "peak_concurrency": 6,
+      "peak_hourly": 8,
+      "rotations": 342,
+      "peak_model_c": 51.49,
+      "injected_hot": 0,
+      "normal_end_overtemp": 0,
+      "stale_callbacks": 1,
+      "max_wait_s": 144,
+      "switches": [
+        {
+          "job": 2,
+          "old": 2,
+          "new": 8,
+          "delay_s": 11.150000000000006
+        }
+      ],
+      "slot_starts": [
+        192,
+        192,
+        1,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "trace": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          48,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          96,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          137.15,
+          8,
+          2,
+          1
+        ],
+        [
+          3,
+          144,
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          192,
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          240,
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          288,
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          336,
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          384,
+          9,
+          1,
+          1
+        ],
+        [
+          9,
+          432,
+          1,
+          1,
+          2
+        ],
+        [
+          10,
+          480,
+          3,
+          1,
+          2
+        ],
+        [
+          11,
+          528,
+          4,
+          1,
+          2
+        ],
+        [
+          48,
+          2304,
+          1,
+          1,
+          6
+        ]
+      ]
+    },
+    "slow_cooling": {
+      "device": 0,
+      "accepted": 1728,
+      "finished": 1500,
+      "starts": 1502,
+      "queued": 226,
+      "running": 2,
+      "pending_stop": 0,
+      "max_queue": 228,
+      "peak_concurrency": 6,
+      "peak_hourly": 8,
+      "rotations": 300,
+      "peak_model_c": 52.0,
+      "injected_hot": 0,
+      "normal_end_overtemp": 0,
+      "stale_callbacks": 0,
+      "max_wait_s": 11466,
+      "switches": [],
+      "slot_starts": [
+        150,
+        150,
+        150,
+        150,
+        151,
+        151,
+        150,
+        150,
+        150,
+        150
+      ],
+      "trace": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          48,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          96,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          144,
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          192,
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          240,
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          288,
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          336,
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          384,
+          8,
+          1,
+          1
+        ],
+        [
+          9,
+          432,
+          9,
+          1,
+          1
+        ],
+        [
+          10,
+          480,
+          2,
+          1,
+          2
+        ],
+        [
+          11,
+          528,
+          3,
+          1,
+          2
+        ],
+        [
+          48,
+          2304,
+          8,
+          1,
+          5
+        ]
+      ]
+    },
+    "fixed_reserve": {
+      "device": 0,
+      "accepted": 1728,
+      "finished": 1536,
+      "starts": 1536,
+      "queued": 192,
+      "running": 0,
+      "pending_stop": 0,
+      "max_queue": 192,
+      "peak_concurrency": 4,
+      "peak_hourly": 8,
+      "rotations": 304,
+      "peak_model_c": 51.87,
+      "injected_hot": 0,
+      "normal_end_overtemp": 0,
+      "stale_callbacks": 0,
+      "max_wait_s": 9416,
+      "switches": [],
+      "slot_starts": [
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        0,
+        0
+      ],
+      "trace": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          48,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          96,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          144,
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          192,
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          240,
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          288,
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          336,
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          384,
+          0,
+          1,
+          2
+        ],
+        [
+          9,
+          432,
+          1,
+          1,
+          2
+        ],
+        [
+          10,
+          480,
+          2,
+          1,
+          2
+        ],
+        [
+          11,
+          528,
+          3,
+          1,
+          2
+        ],
+        [
+          48,
+          2304,
+          7,
+          1,
+          6
+        ]
+      ]
+    },
+    "overload": {
+      "device": 0,
+      "accepted": 2160,
+      "finished": 1920,
+      "starts": 1920,
+      "queued": 240,
+      "running": 0,
+      "pending_stop": 0,
+      "max_queue": 241,
+      "peak_concurrency": 8,
+      "peak_hourly": 8,
+      "rotations": 380,
+      "peak_model_c": 51.99,
+      "injected_hot": 0,
+      "normal_end_overtemp": 0,
+      "stale_callbacks": 0,
+      "max_wait_s": 9570,
+      "switches": [],
+      "slot_starts": [
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "trace": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          38,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          76,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          115,
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          153,
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          192,
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          230,
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          268,
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          307,
+          8,
+          1,
+          1
+        ],
+        [
+          9,
+          345,
+          9,
+          1,
+          1
+        ],
+        [
+          10,
+          384,
+          2,
+          1,
+          2
+        ],
+        [
+          11,
+          422,
+          3,
+          1,
+          2
+        ],
+        [
+          48,
+          1843,
+          8,
+          1,
+          5
+        ]
+      ]
+    }
+  }
+}
